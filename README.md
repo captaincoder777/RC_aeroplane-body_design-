@@ -90,6 +90,10 @@ The power system pairs a **3S 11.1V 2200mAh 35C LiPo** (`~200 g`) with an **A221
 | **CH5** | Right Aileron Servo (`MG90S`) | Roll (Slave channel mixed from CH1) |
 | **CH6–CH10** | Empty | Not used |
 
+### Circuit diagram 
+<img width="803" height="612" alt="image" src="https://github.com/user-attachments/assets/8ee0c1c6-12f1-459f-8c72-d75edbec7612" />
+
+
 ### Transmitter Tuning & Safety Settings
 
 * **Aileron Mix (`CH1 → CH5`):** Because the left and right wing servos are mounted mirrored to each other plugging them into a standard setup makes both flaps move the same way i cleared `CH5` from the top knob (`Aux. channels → Nul`) and set up **Mix 1** with `CH1` as Master and `CH5` as Slave at **100%** so one aileron goes up while the other goes down.
