@@ -60,19 +60,19 @@ Before touching a blade to the Sun Board i modeled the full airframe in Fusion 3
 
 <img width="909" height="672" alt="image" src="https://github.com/user-attachments/assets/1231c866-5a53-4392-841e-14b8b89c9f27" />
 
-
-
 # Full CAD assembly along with Electronics
 
+Rear view servo placement
 <img width="914" height="271" alt="image" src="https://github.com/user-attachments/assets/f4c096e5-ff36-42e6-9b0a-788dd17e5355" />
 
-
+Rudder servo
 <img width="479" height="389" alt="image" src="https://github.com/user-attachments/assets/60f605cf-6500-481d-8c0f-b4697692283a" />
 
 
+Battery & ESC placement
 <img width="466" height="708" alt="image" src="https://github.com/user-attachments/assets/9942337e-3b96-4d4a-aae2-4e19a4af65c3" />
 
-
+Aileron(wing) placement 
 <img width="495" height="192" alt="image" src="https://github.com/user-attachments/assets/0c58ad78-47c1-409d-b0a4-c17c4591a34f" />
 
 ## Electronics & FlySky FS-i6S Setup
